@@ -204,7 +204,7 @@ indistinguishable on AUC but catches 19 % fewer positives.
 ```
 .
 ├── README.md
-├── requirements.txt          # pinned
+├── requirements.txt          # required libraries
 ├── Dockerfile                # trains + serves the Streamlit app
 ├── .env.example              # LLM_API_KEY / LLM_BASE_URL / LLM_MODEL template
 ├── .gitignore                # excludes data/, models/, mlruns/, mlflow.db, .env
