@@ -211,7 +211,7 @@ indistinguishable on AUC but catches 19 % fewer positives.
 ├── pytest.ini
 ├── configs/config.yaml       # data, preprocessing, MLflow and all 7 experiment configs
 ├── src/
-│   ├── preprocess.py         # cleaning, imputation, BMI category, scaling (leakage-safe)
+│   ├── preprocess.py         # cleaning, imputation, BMI category, scaling (leakage-proof)
 │   ├── models.py             # model factory
 │   ├── train.py              # MLflow-tracked training (reads config.yaml)
 │   ├── evaluate.py           # metrics, confusion counts, what-if contributions
