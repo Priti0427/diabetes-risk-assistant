@@ -4,6 +4,8 @@ An end-to-end intelligent application that combines a **trained diabetes-risk cl
 with an **LLM-powered natural-language interface**, tracked with **MLflow**, covered by a
 **pytest** suite, configured from **YAML**, and packaged with **Docker**.
 
+Working Example:
+
 > "I'm a 35-year-old woman with a glucose level of 148 and a BMI of 33.6. What does your model predict?"
 >
 > *"Based on the information you provided, the model estimates a **75% probability** of diabetes
